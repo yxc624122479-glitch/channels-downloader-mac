@@ -1,0 +1,10 @@
+/.build/
+/dist/
+.DS_Store
+*.app/
+*.zip
+*.db
+*.db-shm
+*.db-wal
+.env
+*.log
