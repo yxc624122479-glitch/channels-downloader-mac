@@ -6,7 +6,19 @@
 
 ## 界面预览
 
+### 桌面图标
+
+<img src="docs/desktop-icon.jpg" alt="macOS 桌面上的视频号下载器 App 图标" width="145">
+
+### 启动器窗口
+
 <img src="docs/app-window.png" alt="视频号下载器的 macOS 窗口，显示下载器未运行，以及启动下载器和打开下载文件夹两个按钮" width="420">
+
+### 视频号下载入口
+
+图中右下角的「下载」按钮对应当前视频，右上角也有下载入口。
+
+<img src="docs/channels-download-button.jpg" alt="微信视频号播放页，右下角是当前视频的下载按钮，右上角也有下载入口" width="900">
 
 ## 构建和使用
 
